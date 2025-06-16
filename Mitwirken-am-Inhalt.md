@@ -22,7 +22,7 @@ Es gibt (mindestens) drei Wege:
   - [Manuell über GitHub](#github_manual)
   - [Manuell lokal](#local_manual)
 
-Zum Aufbau der Markdown-Dateien siehe [Edit](Edit)
+Zum Aufbau der Markdown-Dateien siehe [Editieren der Markdown‐Dateien](Editieren-der-Markdown‐Dateien)
 
 <br/>
 <br/>
