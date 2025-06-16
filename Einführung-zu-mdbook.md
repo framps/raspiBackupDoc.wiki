@@ -1,5 +1,3 @@
-## mdbook - Eine kurze Einführung
-
 Offizielle Dokumentation:
 
   - <https://rust-lang.github.io/mdBook/index.html>
