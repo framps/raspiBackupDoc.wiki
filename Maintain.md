@@ -59,7 +59,7 @@ Bei GitHub muss dazu noch in den Einstellungen des Repositories unter
 
          lftp sftp://${WEBSERVER} -e "cd ${WEBSERVER_ROOTDIR} ; rm -r raspiBackupDocs; mirror -R en/book raspiBackupDocs; cd raspiBackupDocs ; mirror -R de/book de ; put htaccess -o .htaccess ; dir ; quit"
 
-     Details zur Konfiguration des Webservers am Beispiel *Apache* siehe [README-apache.md](README-apache.md)
+     Details zur Konfiguration des Webservers am Beispiel *Apache* siehe [Webserver Apache](webserver-apache)
 
   1. commit + push
 
