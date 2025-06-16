@@ -10,7 +10,7 @@ Offizielle Dokumentation:
 Bei *raspiBackupDocs* werden mehrere Zielsprachen erstellt, daher ist dort die
 Aufteilung der Quelldateien und der Aufruf der Tools etwas anders.
 Die Sprachen liegen dort in Unterverzeichnissen je Sprache, was den Tools mitgeteilt werden muss.
-Siehe [EDIT.md](EDIT.md) und [MAINTAIN.md](MAINTAIN.md).
+Siehe [Edit](Edit) und [Maintain](Maintain).
 
 Für die Arbeit an einem neuen Dokument/Buch wird ein neues Verzeichnis angelegt
 
@@ -128,4 +128,4 @@ Es kann natürlich sein, dass beim `mdbook build` Fehler auftreten.
         2025-05-27 02:53:49 [WARN] (mdbook::preprocess::cmd): The command wasn't found, is the "admonish" preprocessor installed?
         2025-05-27 02:53:49 [WARN] (mdbook::preprocess::cmd): 	Command: mdbook-admonish
 
-   Siehe dazu bei [Compilation aus den Quelltexten](INSTALL.md#compile-from-sources)
+   Siehe dazu bei [Compilation aus den Quelltexten](Install#compile-from-sources)
