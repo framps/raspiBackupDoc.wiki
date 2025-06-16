@@ -41,21 +41,15 @@ Dies ist der einfachste Weg!
 
    ![Icon zum Editieren](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/e1-edit-icon.png) 
 
-   ![Icon zum Editieren](../../blob/main/readme-images/e1-edit-icon.png) 
-
-   ![Icon zum Editieren](/blob/main/readme-images/e1-edit-icon.png) 
-
-![e1-edit-icon](https://github.com/user-attachments/assets/83fad103-e8e0-4d18-9cae-1b9bcfbc2444)
-
 
 1. Hinweis zum Forken bestätigen (das kommt nur beim ersten Mal)
 
-   ![Info über das Forken](readme-images/e2-you-need-to-fork-this-repo-to-propose-changes.png)
+   ![Info über das Forken](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/e2-you-need-to-fork-this-repo-to-propose-changes.png)
 
 1. Den Inhalt der Datei editieren, die Änderungen bestätigen ("commit changes")
    und dann den weiteren Schritten zum neuen Branch und Senden des Pull-Request folgen.
 
-   ![Info zum Branchen](readme-images/e3-new-branch-to-send-pull-request.png)
+   ![Info zum Branchen](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/e3-new-branch-to-send-pull-request.png)
 
   1. warten, bis der Repo-Owner den PR annimmt  ;-)
 
@@ -87,28 +81,28 @@ Dies ist der einfachste Weg!
 
 1. Erzeugen eines Forks des Original-Repository
 
-   ![Erzeugen eines Forks des Original-Repos-1](readme-images/01-create-fork-from-original-repo-1.png)
-   ![Erzeugen eines Forks des Original-Repos-2](readme-images/02-create-fork-from-original-repo-2.png)
+   ![Erzeugen eines Forks des Original-Repos-1](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/01-create-fork-from-original-repo-1.png)
+   ![Erzeugen eines Forks des Original-Repos-2](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/02-create-fork-from-original-repo-2.png)
 
 1. Im neu erzeugten Fork im eigenen Repository zu einer zu editierenden Datei navigieren
 
-   ![Im neu erzeugten Fork](readme-images/03-being-in-forked-repo-now.png)
-   ![Navigieren zu einer Datei](readme-images/04-navigate-to-a-source-file.png)
-   ![Datei auswählen](readme-images/05-select-a-file.png)
+   ![Im neu erzeugten Fork](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/03-being-in-forked-repo-now.png)
+   ![Navigieren zu einer Datei](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/04-navigate-to-a-source-file.png)
+   ![Datei auswählen](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/05-select-a-file.png)
 
    Diese editieren, dann committen
 
-   ![Editieren anklicken](readme-images/06-click-edit.png)
-   ![Editieren und commiten](readme-images/07-edit-and-commit.png)
+   ![Editieren anklicken](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/06-click-edit.png)
+   ![Editieren und commiten](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/07-edit-and-commit.png)
 
 1. und in einem neuen Branch speichern
 
-   ![Commit-Meldung ausfüllen und branchen](readme-images/08-fill-commit-message-and-branch.png)
+   ![Commit-Meldung ausfüllen und branchen](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/08-fill-commit-message-and-branch.png)
 
 1. Dann daraus den *Pull Request* erstellen
 
-   ![Änderungen ansehen und PR erstellen](readme-images/09-view-changes-and-create-pr.png)
-   ![Beschreibung ausfüllen und PR erstellen](readme-images/10-fill-description-and-create-pr.png)
+   ![Änderungen ansehen und PR erstellen](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/09-view-changes-and-create-pr.png)
+   ![Beschreibung ausfüllen und PR erstellen](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/10-fill-description-and-create-pr.png)
 
 --------------------
 
