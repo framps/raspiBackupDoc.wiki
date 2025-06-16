@@ -1,6 +1,6 @@
 **Für Maintainer, Repo-Owner, Webserver-Admin**
 
-Zum Aufbau der Markdown-Dateien siehe [Edititieren der Markdown-Dateien](Editieren-der-Markdown-Dateien)
+Zum Aufbau der Markdown-Dateien siehe [Edititieren der Markdown–Dateien](Editieren-der-Markdown–Dateien)
 
 ## Arbeitsablauf bei automatischer Generierung bei z.B. *GitHub Pages*
 
