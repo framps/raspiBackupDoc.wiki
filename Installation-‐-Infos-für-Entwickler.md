@@ -1,5 +1,3 @@
-# Für Entwickler
-
 Entwickler, die die Dokumentation (auch) lokal generieren möchten, benötigen ein paar Tools.
 
 <a name="rust-compiler"></a>
