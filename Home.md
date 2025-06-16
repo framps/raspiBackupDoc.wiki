@@ -23,5 +23,5 @@ Um das Ergebnis in eine ansprechende und gut zu navigierende Form zu bringen, is
 
 Details dazu finden sich in den Kapiteln
 
- - [für Mitwirkende am Inhalt](contribute)
- - [für Maintainer](maintain)
+ - [Mitwirken am Inhalt](Mitwirken-am-Inhalt)
+ - [Pflege des Repos](Pflege-des-Repos)
