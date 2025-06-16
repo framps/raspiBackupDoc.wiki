@@ -1,6 +1,6 @@
 # Maintainer, Repo-Owner, Webserver-Admin
 
-Zum Aufbau der Markdown-Dateien siehe [EDIT.md](EDIT.md)
+Zum Aufbau der Markdown-Dateien siehe [Edit](edit)
 
 ## Arbeitsablauf bei automatischer Generierung bei z.B. *GitHub Pages*
 
