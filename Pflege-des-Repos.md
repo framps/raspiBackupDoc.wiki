@@ -1,6 +1,6 @@
 **Für Maintainer, Repo-Owner, Webserver-Admin**
 
-Zum Aufbau der Markdown-Dateien siehe [Edit](Edit)
+Zum Aufbau der Markdown-Dateien siehe [Edititieren der Markdown-Dateien](Editieren-der-Markdown-Dateien)
 
 ## Arbeitsablauf bei automatischer Generierung bei z.B. *GitHub Pages*
 
@@ -28,7 +28,7 @@ Bei GitHub muss dazu noch in den Einstellungen des Repositories unter
 > [!IMPORTANT]
 > Voraussetzungen beim lokalen Generieren:
 > Die Rust-Umgebung inkl. Compiler `rustc`, `mdbook` und Präprozessoren für `mdbook` müssen installiert sein.
-> Siehe [Install](Install).
+> Siehe [Installation - Infos für Entwickler](Installation-‐-Infos-für-Entwickler).
 
   1. lokales Editieren von Markdown-Datei(en)
   1. lokales Generieren der Webseite(n)
