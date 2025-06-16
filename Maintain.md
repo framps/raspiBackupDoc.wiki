@@ -28,7 +28,7 @@ Bei GitHub muss dazu noch in den Einstellungen des Repositories unter
 > [!IMPORTANT]
 > Voraussetzungen beim lokalen Generieren:
 > Die Rust-Umgebung inkl. Compiler `rustc`, `mdbook` und Präprozessoren für `mdbook` müssen installiert sein.
-> Siehe [INSTALL.md](INSTALL.md).
+> Siehe [Install](Install).
 
   1. lokales Editieren von Markdown-Datei(en)
   1. lokales Generieren der Webseite(n)
