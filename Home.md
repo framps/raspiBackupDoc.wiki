@@ -1,3 +1,16 @@
+> [!NOTE]                                                                                                                                                                                                                                
+> Diese Dokumentation zu *raspiBackup* ist initial durch Übertragung und Bearbeitung der                                                                                                                                                 
+> Original-Texte von der Webseite von framp entstanden.                                                                                                                                                                                  
+>                                                                                                                                                                                                                                        
+> Die Dokumentation wird (mindestens) zweisprachig ausgeführt, zuerst Englisch und Deutsch.                                                                                                                                              
+> Zum Wechseln der Sprache ist oben rechts ein kleines Globus-Icon vorhanden.                                                                                                                                                            
+>                                                                                                                                                                                                                                        
+> Aktuell erfolgt ein Review der deutschen Seiten und die Übersetzung nach Englisch.                                                                                                                                                     
+>                                                                                                                                                                                                                                        
+> Die generierte Dokumentation ist momentan zu erreichen unter:                                                                                                                                                                          
+>                                                                                                                                                                                                                                        
+>  - https://rpi-simonz.github.io/raspiBackupDocs/                                                                                                                                                                                       
+                                                        
 # Dokumentation für raspiBackup
 
 Die neue Dokumentation ist in einer einfachen Auszeichnungssprache, *Markdown*, geschrieben.
