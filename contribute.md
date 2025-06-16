@@ -41,6 +41,8 @@ Dies ist der einfachste Weg!
 
    ![Icon zum Editieren](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/e1-edit-icon.png) 
 
+   ![Icon zum Editieren](../../blob/main/readme-images/e1-edit-icon.png) 
+
 ![e1-edit-icon](https://github.com/user-attachments/assets/83fad103-e8e0-4d18-9cae-1b9bcfbc2444)
 
 
