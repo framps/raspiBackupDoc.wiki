@@ -18,7 +18,7 @@ Die automatische Generierung wird durch die im Repository enthaltene Datei
 Bei GitHub muss dazu noch in den Einstellungen des Repositories unter
 "Build and deployment" ausgewählt werden: "GitHub Actions":
 
-![github-pages-settings](https://rpi-simonz.github.io/raspiBackupDocs/blob/main/readme-images/m1-github-pages-settings.png)
+![github-pages-settings](https://github.com/rpi-simonz/raspiBackupDocs/blob/main/readme-images/m1-github-pages-settings.png)
 
 
 
