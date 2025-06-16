@@ -1,5 +1,3 @@
-# Mitwirken an der Dokumentation
-
 Leser/Nutzer, die etwas zur Dokumentation beitragen möchten,
 können dies folgendermaßen tun:
 
