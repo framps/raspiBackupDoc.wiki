@@ -1,6 +1,6 @@
 # Maintainer, Repo-Owner, Webserver-Admin
 
-Zum Aufbau der Markdown-Dateien siehe [Edit](edit)
+Zum Aufbau der Markdown-Dateien siehe [Edit](Edit)
 
 ## Arbeitsablauf bei automatischer Generierung bei z.B. *GitHub Pages*
 
@@ -8,7 +8,7 @@ Zum Aufbau der Markdown-Dateien siehe [Edit](edit)
   1. commit + push
   1. ca. 30 Sekunden warten, bis die neue Doku generiert und deployed wurde
 
-Die generierte Dokumentation ist über folgenden Link (GitHub Pages) zu erreichen:
+Die generierte Dokumentation ist über folgende URL (GitHub Pages) zu erreichen:
 
   - https://rpi-simonz.github.io/raspiBackupDocs/
 
