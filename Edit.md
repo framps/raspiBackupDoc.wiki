@@ -18,7 +18,7 @@ Die eigentlichen Inhalte sind Textdateien (im *Markdown*-Format), die sich mit j
 Hilfreich ist ein Editor, der bei der Darstellung unterstützt ("Syntax Highlighting").
 **TODO**: Beispiele.
 
-Eine kurze Einführung zum verwendeten Generierungstool *mdbook* gibt es [hier](MDBOOK_INTRO.md).
+Eine kurze Einführung zum verwendeten Generierungstool *mdbook* gibt es hier: [mdbook intro](mdbook-intro).
 
 **Tipp**: Siehe auch Originalbeschreibung von *mdbook* <https://rust-lang.github.io/mdBook/guide/creating.html>
 
